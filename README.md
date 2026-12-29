@@ -1,12 +1,12 @@
-Iris Flower Classification 🌸
+# Iris Flower Classification 🌸
 
-Project Overview
+# Project Overview
 
 This is my Data Science and Machine Learning internship project.
 
 The project focuses on classifying Iris flowers into three different species using Machine Learning.
 
-Dataset
+# Dataset
 
 Iris Flower Dataset
 
@@ -17,7 +17,7 @@ Iris Flower Dataset
   - Versicolor
   - Virginica
 
-Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -26,7 +26,7 @@ Technologies Used
 - Seaborn
 - Scikit-learn
 
-Project Workflow
+## Project Workflow
 
 1. Data Loading
 2. Data Exploration
@@ -35,21 +35,20 @@ Project Workflow
 5. Model Training
 6. Model Evaluation
 
-Model Performance
+## Model Performance
 
 Model Accuracy: 100% on the test dataset.
 
-Evaluation Metrics
+## Evaluation Metrics
 
 - Precision
 - Recall
 - F1-Score
 - Confusion Matrix
 
-Conclusion
+## Conclusion
 
 The Machine Learning model successfully classified the three Iris flower species based on their measurements.
 
-Author
-
-Data Science Intern
+## Author
+Aakanksha Thube
