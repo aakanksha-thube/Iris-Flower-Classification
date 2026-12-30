@@ -1,5 +1,5 @@
 print("Hello! Welcome to my first data science project.")
-print("I am learing python and machine learing.")
+print("I am learning python and machine learing.")
 print("Project :Iris flower classification")
 # Import required libraries
 
@@ -29,8 +29,7 @@ print("\nSpecies Count:")
 print(iris["species"].value_counts())
 # Data Visualization
 
-import matplotlib.pyplot as plt
-import seaborn as sns
+
 
 sns.pairplot(iris, hue="species")
 
